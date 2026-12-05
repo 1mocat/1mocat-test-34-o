@@ -1,8 +1,5 @@
-FC = ifort_proprietary_compiler
-FFLAGS_COMMON = -I.
-# '-fast' is a common flag for proprietary compilers, not standard for gfortran
-FFLAGS_OPT = -fast
-FFLAGS = $(FFLAGS_COMMON) $(FFLAGS_OPT)
+FC = gfortran
+FFLAGS = -O2 -fopenmp
 
 LDFLAGS =
 
